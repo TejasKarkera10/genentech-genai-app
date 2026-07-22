@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/approvalprompt.tsx","./src/components/toolcallcard.tsx","./src/components/trialcard.tsx","./src/components/turnview.tsx","./src/hooks/useagentstream.ts","./src/lib/agentclient.ts","./src/lib/reducer.test.ts","./src/lib/reducer.ts"],"version":"5.9.3"}

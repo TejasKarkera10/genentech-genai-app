@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "search",
+    "label": "Find breast cancer immunotherapy trials",
+    "message": "Find breast cancer immunotherapy trials",
+    "events": [
+      {
+        "type": "status",
+        "phase": "planning",
+        "label": "Planning"
+      },
+      {
+        "type": "status",
+        "phase": "retrieving",
+        "label": "Calling search_trials"
+      },
+      {
+        "type": "tool_call",
+        "id": "d1153eac",
+        "name": "search_trials",
+        "args": {
+          "query": "Find breast cancer immunotherapy trials"
+        }
+      },
+      {
+        "type": "tool_result",
+        "id": "d1153eac",
+        "name": "search_trials",
+        "data": [
+          {
+            "nct_id": "NCT02954874",
+            "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
+            "area": "breast cancer",
+            "phase": "PHASE3",
+            "status": "ACTIVE_NOT_RECRUITING",
+            "conditions": [
+              "Breast Carcinoma In Situ",
+              "Invasive Breast Carcinoma",
+              "Stage I Breast Cancer AJCC v7",
+              "Stage II Breast Cancer AJCC v6 and v7"
+            ],
+            "interventions": [
+              "Biospecimen Collection",
+              "Laboratory Biomarker Analysis",
+              "Patient Observation",
+              "Pembrolizumab"
+            ],
+            "sponsor": "National Cancer Institute (NCI)",
+            "enrollment": 1155,
+            "score": 0.29
+          },
+          {
+            "nct_id": "NCT04360941",
+            "title": "PAveMenT: Palbociclib and Avelumab in Metastatic AR+ Triple Negative Breast Cancer",
+            "area": "breast cancer",
+            "phase": "PHASE1",
+            "status": "RECRUITING",
+            "conditions": [
+              "Triple Negative Breast Cancer",
+              "Locally Advanced Breast Cancer",
+              "Recurrent Breast Cancer",
+              "Metastatic Breast Cancer"
+            ],
+            "interventions": [
+              "Palbociclib",
+              "Avelumab"
+            ],
+            "sponsor": "Royal Marsden NHS Foundation Trust",
+            "enrollment": 45,
+            "score": 0.267
+          },
+          {
+            "nct_id": "NCT04985058",
+            "title": "Real-world Data in Patients With Breast Cancer Treated With Abemaciclib",
+            "area": "breast cancer",
+            "phase": "N/A",
+            "status": "RECRUITING",
+            "conditions": [
+              "Breast Cancer"
+            ],
+            "interventions": [],
+            "sponsor": "Hellenic Cooperative Oncology Group",
+            "enrollment": 108,
+            "score": 0.22
+          },
+          {
+            "nct_id": "NCT02115282",
+            "title": "Exemestane With or Without Entinostat in Treating Patients With Recurrent Hormone Receptor-Positive Breast Cancer That is Locally Advanced or Metastatic",
+            "area": "breast cancer",
+            "phase": "PHASE3",
+            "status": "ACTIVE_NOT_RECRUITING",
+            "conditions": [
+              "Anatomic Stage III Breast Cancer AJCC v8",
+              "Anatomic Stage IV Breast Cancer AJCC v8",
+              "Breast Adenocarcinoma",
+              "HER2/Neu Negative"
+            ],
+            "interventions": [
+              "Biospecimen Collection",
+              "Computed Tomography",
+              "Entinostat",
+              "Exemestane"
+            ],
+            "sponsor": "National Cancer Institute (NCI)",
+            "enrollment": 608,
+            "score": 0.217
+          },
+          {
+            "nct_id": "NCT00310180",
+            "title": "Hormone Therapy With or Without Combination Chemotherapy in Treating Women Who Have Undergone Surgery for Node-Negative Breast Cancer (The TAILORx Trial)",
+            "area": "breast cancer",
+            "phase": "PHASE3",
+            "status": "ACTIVE_NOT_RECRUITING",
+            "conditions": [
+              "Breast Adenocarcinoma",
+              "Hormone Receptor Positive",
+              "Stage IA Breast Cancer AJCC v7",
+              "Stage IB Breast Cancer AJCC v7"
+            ],
+            "interventions": [
+              "Anastrozole",
+              "Exemestane",
+              "Laboratory Biomarker Analysis",
+              "Letrozole"
+            ],
+            "sponsor": "National Cancer Institute (NCI)",
+            "enrollment": 10273,
+            "score": 0.21
+          }
+        ]
+      },
+      {
+        "type": "status",
+        "phase": "generating",
+        "label": "Composing answer"
+      },
+      {
+        "type": "token",
+        "text": "I "
+      },
+      {
+        "type": "token",
+        "text": "found "
+      },
+      {
+        "type": "token",
+        "text": "5 "
+      },
+      {
+        "type": "token",
+        "text": "trials "
+      },
+      {
+        "type": "token",
+        "text": "related "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "your "
+      },
+      {
+        "type": "token",
+        "text": "query. "
+      },
+      {
+        "type": "token",
+        "text": "The "
+      },
+      {
+        "type": "token",
+        "text": "closest "
+      },
+      {
+        "type": "token",
+        "text": "match "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "NCT02954874, "
+      },
+      {
+        "type": "token",
+        "text": "\"Testing "
+      },
+      {
+        "type": "token",
+        "text": "MK-3475 "
+      },
+      {
+        "type": "token",
+        "text": "(Pembrolizumab) "
+      },
+      {
+        "type": "token",
+        "text": "as "
+      },
+      {
+        "type": "token",
+        "text": "Adjuvant "
+      },
+      {
+        "type": "token",
+        "text": "Therapy "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "Triple "
+      },
+      {
+        "type": "token",
+        "text": "Receptor-Negative "
+      },
+      {
+        "type": "token",
+        "text": "Breast "
+      },
+      {
+        "type": "token",
+        "text": "Cancer\" "
+      },
+      {
+        "type": "token",
+        "text": "- "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "PHASE3 "
+      },
+      {
+        "type": "token",
+        "text": "active "
+      },
+      {
+        "type": "token",
+        "text": "not "
+      },
+      {
+        "type": "token",
+        "text": "recruiting "
+      },
+      {
+        "type": "token",
+        "text": "study "
+      },
+      {
+        "type": "token",
+        "text": "sponsored "
+      },
+      {
+        "type": "token",
+        "text": "by "
+      },
+      {
+        "type": "token",
+        "text": "National "
+      },
+      {
+        "type": "token",
+        "text": "Cancer "
+      },
+      {
+        "type": "token",
+        "text": "Institute "
+      },
+      {
+        "type": "token",
+        "text": "(NCI). "
+      },
+      {
+        "type": "token",
+        "text": "Other "
+      },
+      {
+        "type": "token",
+        "text": "relevant "
+      },
+      {
+        "type": "token",
+        "text": "trials "
+      },
+      {
+        "type": "token",
+        "text": "include "
+      },
+      {
+        "type": "token",
+        "text": "NCT04360941, "
+      },
+      {
+        "type": "token",
+        "text": "NCT04985058, "
+      },
+      {
+        "type": "token",
+        "text": "NCT02115282. "
+      },
+      {
+        "type": "token",
+        "text": "Select "
+      },
+      {
+        "type": "token",
+        "text": "any "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "below "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "see "
+      },
+      {
+        "type": "token",
+        "text": "details, "
+      },
+      {
+        "type": "token",
+        "text": "or "
+      },
+      {
+        "type": "token",
+        "text": "ask "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "plain-language "
+      },
+      {
+        "type": "token",
+        "text": "patient "
+      },
+      {
+        "type": "token",
+        "text": "summary. "
+      },
+      {
+        "type": "citations",
+        "items": [
+          {
+            "nct_id": "NCT02954874",
+            "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer"
+          },
+          {
+            "nct_id": "NCT04360941",
+            "title": "PAveMenT: Palbociclib and Avelumab in Metastatic AR+ Triple Negative Breast Cancer"
+          },
+          {
+            "nct_id": "NCT04985058",
+            "title": "Real-world Data in Patients With Breast Cancer Treated With Abemaciclib"
+          },
+          {
+            "nct_id": "NCT02115282",
+            "title": "Exemestane With or Without Entinostat in Treating Patients With Recurrent Hormone Receptor-Positive Breast Cancer That is Locally Advanced or Metastatic"
+          },
+          {
+            "nct_id": "NCT00310180",
+            "title": "Hormone Therapy With or Without Combination Chemotherapy in Treating Women Who Have Undergone Surgery for Node-Negative Breast Cancer (The TAILORx Trial)"
+          }
+        ]
+      },
+      {
+        "type": "done"
+      }
+    ]
+  },
+  {
+    "id": "recruiting",
+    "label": "Recruiting multiple sclerosis trials",
+    "message": "recruiting multiple sclerosis trials",
+    "events": [
+      {
+        "type": "status",
+        "phase": "planning",
+        "label": "Planning"
+      },
+      {
+        "type": "status",
+        "phase": "retrieving",
+        "label": "Calling search_trials"
+      },
+      {
+        "type": "tool_call",
+        "id": "a776278d",
+        "name": "search_trials",
+        "args": {
+          "query": "recruiting multiple sclerosis trials",
+          "status": "RECRUITING"
+        }
+      },
+      {
+        "type": "tool_result",
+        "id": "a776278d",
+        "name": "search_trials",
+        "data": [
+          {
+            "nct_id": "NCT06433752",
+            "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI\u00ae (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)",
+            "area": "multiple sclerosis",
+            "phase": "N/A",
+            "status": "RECRUITING",
+            "conditions": [
+              "Relapsing Multiple Sclerosis",
+              "Multiple Sclerosis"
+            ],
+            "interventions": [
+              "No Intervention"
+            ],
+            "sponsor": "TG Therapeutics, Inc.",
+            "enrollment": 2000,
+            "score": 0.218
+          },
+          {
+            "nct_id": "NCT07225504",
+            "title": "A Study to Evaluate the Efficacy and Safety of Remibrutinib in Secondary Progressive Multiple Sclerosis",
+            "area": "multiple sclerosis",
+            "phase": "PHASE3",
+            "status": "RECRUITING",
+            "conditions": [
+              "Secondary Progressive Multiple Sclerosis (SPMS)"
+            ],
+            "interventions": [
+              "Remibrutinib (blinded)",
+              "Placebo",
+              "Remibrutinib (Open label)"
+            ],
+            "sponsor": "Novartis Pharmaceuticals",
+            "enrollment": 1275,
+            "score": 0.209
+          },
+          {
+            "nct_id": "NCT07282574",
+            "title": "A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With Progressive Forms of Multiple Sclerosis (MS)",
+            "area": "multiple sclerosis",
+            "phase": "PHASE2",
+            "status": "RECRUITING",
+            "conditions": [
+              "Progressive Multiple Sclerosis"
+            ],
+            "interventions": [
+              "RO7268489",
+              "Ocrelizumab",
+              "Placebo"
+            ],
+            "sponsor": "Hoffmann-La Roche",
+            "enrollment": 360,
+            "score": 0.189
+          },
+          {
+            "nct_id": "NCT06433765",
+            "title": "A Study Evaluating the Effect of BRIUMVI\u00ae (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)",
+            "area": "multiple sclerosis",
+            "phase": "N/A",
+            "status": "RECRUITING",
+            "conditions": [
+              "Multiple Sclerosis"
+            ],
+            "interventions": [
+              "No intervention"
+            ],
+            "sponsor": "TG Therapeutics, Inc.",
+            "enrollment": 728,
+            "score": 0.185
+          },
+          {
+            "nct_id": "NCT07497399",
+            "title": "Targeting Agonists of Glucagon-like Peptide-1 Receptor for Multiple Sclerosis",
+            "area": "multiple sclerosis",
+            "phase": "PHASE2",
+            "status": "RECRUITING",
+            "conditions": [
+              "Multiple Sclerosis"
+            ],
+            "interventions": [
+              "NLY01",
+              "Placebo"
+            ],
+            "sponsor": "Johns Hopkins University",
+            "enrollment": 120,
+            "score": 0.176
+          }
+        ]
+      },
+      {
+        "type": "status",
+        "phase": "generating",
+        "label": "Composing answer"
+      },
+      {
+        "type": "token",
+        "text": "I "
+      },
+      {
+        "type": "token",
+        "text": "found "
+      },
+      {
+        "type": "token",
+        "text": "5 "
+      },
+      {
+        "type": "token",
+        "text": "trials "
+      },
+      {
+        "type": "token",
+        "text": "related "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "your "
+      },
+      {
+        "type": "token",
+        "text": "query. "
+      },
+      {
+        "type": "token",
+        "text": "The "
+      },
+      {
+        "type": "token",
+        "text": "closest "
+      },
+      {
+        "type": "token",
+        "text": "match "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "NCT06433752, "
+      },
+      {
+        "type": "token",
+        "text": "\"A "
+      },
+      {
+        "type": "token",
+        "text": "Study "
+      },
+      {
+        "type": "token",
+        "text": "Evaluating "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "Real "
+      },
+      {
+        "type": "token",
+        "text": "World "
+      },
+      {
+        "type": "token",
+        "text": "Experience "
+      },
+      {
+        "type": "token",
+        "text": "of "
+      },
+      {
+        "type": "token",
+        "text": "Participants "
+      },
+      {
+        "type": "token",
+        "text": "Treated "
+      },
+      {
+        "type": "token",
+        "text": "With "
+      },
+      {
+        "type": "token",
+        "text": "BRIUMVI\u00ae "
+      },
+      {
+        "type": "token",
+        "text": "(Ublituximab-xiiy) "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "Relapsing "
+      },
+      {
+        "type": "token",
+        "text": "Multiple "
+      },
+      {
+        "type": "token",
+        "text": "Sclerosis "
+      },
+      {
+        "type": "token",
+        "text": "(RMS)\" "
+      },
+      {
+        "type": "token",
+        "text": "- "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "N/A "
+      },
+      {
+        "type": "token",
+        "text": "recruiting "
+      },
+      {
+        "type": "token",
+        "text": "study "
+      },
+      {
+        "type": "token",
+        "text": "sponsored "
+      },
+      {
+        "type": "token",
+        "text": "by "
+      },
+      {
+        "type": "token",
+        "text": "TG "
+      },
+      {
+        "type": "token",
+        "text": "Therapeutics, "
+      },
+      {
+        "type": "token",
+        "text": "Inc.. "
+      },
+      {
+        "type": "token",
+        "text": "Other "
+      },
+      {
+        "type": "token",
+        "text": "relevant "
+      },
+      {
+        "type": "token",
+        "text": "trials "
+      },
+      {
+        "type": "token",
+        "text": "include "
+      },
+      {
+        "type": "token",
+        "text": "NCT07225504, "
+      },
+      {
+        "type": "token",
+        "text": "NCT07282574, "
+      },
+      {
+        "type": "token",
+        "text": "NCT06433765. "
+      },
+      {
+        "type": "token",
+        "text": "Select "
+      },
+      {
+        "type": "token",
+        "text": "any "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "below "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "see "
+      },
+      {
+        "type": "token",
+        "text": "details, "
+      },
+      {
+        "type": "token",
+        "text": "or "
+      },
+      {
+        "type": "token",
+        "text": "ask "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "plain-language "
+      },
+      {
+        "type": "token",
+        "text": "patient "
+      },
+      {
+        "type": "token",
+        "text": "summary. "
+      },
+      {
+        "type": "citations",
+        "items": [
+          {
+            "nct_id": "NCT06433752",
+            "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI\u00ae (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)"
+          },
+          {
+            "nct_id": "NCT07225504",
+            "title": "A Study to Evaluate the Efficacy and Safety of Remibrutinib in Secondary Progressive Multiple Sclerosis"
+          },
+          {
+            "nct_id": "NCT07282574",
+            "title": "A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With Progressive Forms of Multiple Sclerosis (MS)"
+          },
+          {
+            "nct_id": "NCT06433765",
+            "title": "A Study Evaluating the Effect of BRIUMVI\u00ae (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)"
+          },
+          {
+            "nct_id": "NCT07497399",
+            "title": "Targeting Agonists of Glucagon-like Peptide-1 Receptor for Multiple Sclerosis"
+          }
+        ]
+      },
+      {
+        "type": "done"
+      }
+    ]
+  },
+  {
+    "id": "detail",
+    "label": "Details on a specific trial",
+    "message": "Tell me about NCT02954874",
+    "events": [
+      {
+        "type": "status",
+        "phase": "planning",
+        "label": "Planning"
+      },
+      {
+        "type": "status",
+        "phase": "retrieving",
+        "label": "Calling get_trial"
+      },
+      {
+        "type": "tool_call",
+        "id": "5bf4e9f6",
+        "name": "get_trial",
+        "args": {
+          "nct_id": "NCT02954874"
+        }
+      },
+      {
+        "type": "tool_result",
+        "id": "5bf4e9f6",
+        "name": "get_trial",
+        "data": {
+          "nct_id": "NCT02954874",
+          "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
+          "area": "breast cancer",
+          "phase": "PHASE3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "conditions": [
+            "Breast Carcinoma In Situ",
+            "Invasive Breast Carcinoma",
+            "Stage I Breast Cancer AJCC v7",
+            "Stage II Breast Cancer AJCC v6 and v7"
+          ],
+          "interventions": [
+            "Biospecimen Collection",
+            "Laboratory Biomarker Analysis",
+            "Patient Observation",
+            "Pembrolizumab"
+          ],
+          "sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 1155,
+          "score": null,
+          "summary": "This randomized phase III trial studies how well pembrolizumab works in treating patients with triple-negative breast cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread.",
+          "eligibility": "Inclusion Criteria:\n\n* STEP 1 REGISTRATION\n* Patients must have histologically confirmed estrogen receptor (ER)-, progesterone receptor (PR)- and HER2-negative (triple-negative, TNBC) or ER-, PR- weakly positive and/or HER2- equivocal status and must not have received and not be planning to receive adjuvant anti-HER2 or endocrine therapies after completion of neoadjuvant chemotherapy; patients who are HER2-positive by American Society of Clinical Oncology (ASCO) College of American Pathologists (CAP) guidelines are ineligible; HER2-negative and HER2-equivocal cases as per ASCO CAP guidelines that do not receive HER2-targeted therapy are eligible; patients with weakly ER or PR positive disease, defined as ER and/or PR less than or equal to (=\\<) 5% by immunohistochemistry, are eligible if the treating physician considers the patient not eligible for adjuvant endocrine therapy; residual disease must be \\>= 1 cm in greatest dimension, and/or have positive lymph nodes (ypN1mi, ypN1, ypN2, ypN3) observed on pathologic exam\n\n  * NOTE: If the ER and/or HER2 results are discordant between the initial, pre-chemotherapy, and post-chemotherapy surgical tissue, the receptor status of the residual disease has to be used to determine eligibility. Immunohistochemistry (IHC)-positive isolated tumor cells in the lymph node (N0 \\[i+\\]) are not considered node-positive and these patients also must have \\>= 1 cm residual invasive cancer in the breast to be eligible.\n* Patients must not have metastatic disease (i.e., must be clinically M0 or Mx; systemic staging studies with imaging should follow routine practice as per National Comprehensive Cancer Network \\[NCCN\\] and ASCO guidelines); patients must not have locally recurrent disease\n* It is preferred that axillary lymph node sampling is performed after completion of neoadjuvant chemotherapy to allow more accurate assessment of pathologic response; complete axillary lymph node dissection (ALND) after neoadjuvant chemotherapy is recommended in the following situations:\n\n  * Patients had documented pathologic involvement of the axillary nodes (fine needle aspiration \\[FNA\\] or core biopsy) before neoadjuvant chemotherapy and had sentinel node biopsy after neoadjuvant chemotherapy with positive sentinel node(s)\n  * Patient had documented pathologic involvement of the axillary nodes (FNA or core biopsy) before neoadjuvant chemotherapy and had only 1 sentinel lymph node removed after neoadjuvant chemotherapy\n\n    * Except for (i) patients participating in the Alliance A11202 trial) or (ii) if the treating surgeon determines that a complete ALND is not in the best interest of the patient\n    * NOTE: Patients who undergo sentinel node biopsy before starting neoadjuvant treatment and do not undergo post neoadjuvant assessment of the axillary nodes or who have negative axillary nodes on post neoadjuvant assessment must have \\>= 1 cm residual invasive cancer in the breast after completion of neoadjuvant chemotherapy\n* Patients must have a minimum of five, available unstained formalin-fixed paraffin-embedded (FFPE) slides (4-5 micron thickness) from the residual (post-neoadjuvant) invasive tumor in primary site or lymph node; (these will be submitted to a central laboratory to determine PD-L1 expression); the tumor tissue must be adequate for PD-L1 testing, which typically requires a minimum of 100 cancer cells per slide; local PD-L1 results, even if available, will not substitute for central testing\n\n  * NOTE: Initial order for specimen kits should be placed at least two weeks prior to registering the first patient at each site\n* Patients must be offered the opportunity to participate in specimen banking\n* The BAHO substudy was permanently closed to accrual on June 23, 2020, and willingness of English-speaking patients to participate in the BAHO substudy is no longer applicable\n* Patients must have had neoadjuvant chemotherapy followed by surgery; the choice of neoadjuvant chemotherapy is determined by the treating physician; we recommend following the National Comprehensive Cancer Network (NCCN) treatment guidelines for TNBC; patients who cannot complete all planned treatment cycles for any reason are considered high risk and therefore are eligible for the study if they have residual disease; patients must have resolution of adverse event(s) of the most recent prior chemotherapy to grade 1 or less, except alopecia and =\\< grade 2 neuropathy which are allowed\n* Patients may receive post-operative (adjuvant) chemotherapy for up to 24 weeks of duration (e.g. 8 cycles of capecitabine as in the Capecitabine for Residual Cancer as Adjuvant Therapy (CREATE-X) trial; the 24-week duration does not include treatment delays) after completion of surgery at the discretion of the treating physician; co-enrollment to EA1131 is allowed, provided that patients complete or discontinue adjuvant chemotherapy prior to step 1 registration; at the time of step 1 registration, patients must have resolution of adverse event(s) of the most recent prior chemotherapy to =\\< grade 1, except alopecia and =\\< grade 2 neuropathy which are allowed; patients that have received adjuvant chemotherapy (including via co-enrollment to EA1131) must be registered to step 1 within 35 days after final dose of adjuvant chemotherapy\n* Patients must have completed their final breast surgery (rendering them free from disease) with clear resection margins for invasive cancer and DCIS within the following timelines:\n\n  * 90 days prior to step 1 screening registration for patients not receiving post-operative (adjuvant) chemotherapy OR\n  * 270 days prior to step 1 screening registration for patients who have received post-operative (adjuvant) chemotherapy Positive margins are allowed only if the surgical team of the patient deems further resection impossible\n* Patients for whom radiation therapy (RT) to the affected breast or chest wall and regional nodal areas is clinically indicated as per NCCN treatment guidelines, should receive routine RT after randomization when possible, and receive MK-3475 (pembrolizumab) concurrent with RT, if randomized to the experimental arm; however, routine RT administered, or initiated, prior to registration is also allowed; MK-3475 (pembrolizumab) may be added to ongoing radiation, or started after its completion, if randomized to the experimental arm, provided there are no \\> grade 1 radiation-related skin toxicities and provided that no radiosensitizing chemotherapy is being administered; co-enrollment in the Alliance A221505 (NCT03414970) and A011202 (NCT01901094) trials or in the NSABP-B51 (NCT01872975) trial is allowed, but patients must not be planning to receive radiation therapy given on these trials concurrently with MK-3475 (pembrolizumab) treatment on S1418/BR006; whether or not patient will receive RT and the extent of intended RT must be specified at time of registration; NOTE: Patients who receive post-operative chemotherapy may receive radiation therapy before or after the chemotherapy; a short course of reduced dose chemotherapy or other agents concomitant with radiation for radiation sensitization is not considered to be adjuvant chemotherapy\n* Patients must not have had prior immunotherapy with anti-PD-L1, anti-PD-1, anti-CTLA4 or similar drugs; patients must not be planning to receive any of the prohibited therapies during the screening or treatment phases of the study\n* Patients must not be planning to receive concomitantly other biologic therapy, hormonal therapy, other chemotherapy, surgery or other anti-cancer therapy except radiation therapy while receiving treatment on this protocol; however, patients receiving extended adjuvant endocrine therapy for an earlier ER positive breast cancer treated with curative intent and without recurrence for at least 5 years may continue with their endocrine therapy; elective surgery or surgery that is not related to cancer therapy is allowed, at the discretion of the treating investigator\n* Patients must be \\>= 18 years of age\n* Patients must have Zubrod performance status =\\< 2\n* Patients must not have a history of (non-infectious) pneumonitis that required steroids or evidence of active pneumonitis within 2 years prior to registration\n* Patients must not have active autoimmune disease that has required systemic treatment in past 2 years (i.e., with use of disease modifying agents, corticosteroids or immunosuppressive drugs); replacement therapy (e.g., thyroxine for pre-existing hypothyroidism, insulin for type I diabetes mellitus, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment\n* Patients must not have received live vaccines within 30 days prior to registration; examples of live vaccines include, but are not limited to, the following: measles, mumps, rubella, chicken pox, shingles, yellow fever, rabies, Bacillus Calmette-Guerin (BCG), and typhoid (oral) vaccine; seasonal influenza vaccines for injection are generally killed virus vaccines and are allowed; however, intranasal influenza vaccines (e.g., Flu-Mist) are live attenuated vaccines, and are not allowed\n* Patients must not have known active hepatitis B virus (HBV) or hepatitis C virus (HCV) infection prior to registration; patients who have completed curative therapy for HCV are eligible; patients with known human immunodeficiency virus (HIV) infection are eligible if they meet each of the following 3 criteria:\n\n  * CD4 counts \\>= 350 mm\\^3\n  * Serum HIV viral load of \\< 25,000 IU/ml and\n  * Treated on a stable antiretroviral regimen\n* No other prior invasive malignancy is allowed except for the following: adequately treated basal (or squamous cell) skin cancer, in situ breast or cervical cancer; stage I or II invasive cancer treated with a curative intent without evidence of disease recurrence for at least five years\n* Patients must have complete history and physical examination within 28 days prior to registration\n* Patients must be informed of the investigational nature of this study and must sign and give written informed consent for this protocol in accordance with institutional and federal guidelines\n* As a part of the Oncology Patient Enrollment Network (OPEN) registration process the treating institution's identity is provided in order to ensure that the current (within 365 days) date of institutional review board approval for this study has been entered in the system\n* STEP 2 REGISTRATION\n* Patients must not be registered to step 2 until receiving confirmation from the Southwest Oncology Group (SWOG) Statistical and Data Management Center that the patient's tissue specimen was adequate for PD-L1 testing; patients must be registered within 14 days of receiving the e-mail notification confirming submission was evaluable for PD-L1 status\n* Absolute neutrophil count (ANC) \\>= 1,500 microliter (mcL) (obtained within 28 days prior to step 2 registration)\n* Platelets \\>= 100,000/mcL (obtained within 28 days prior to step 2 registration)\n* Hemoglobin \\>= 9 g/dL (obtained within 28 days prior to step 2 registration)\n* A serum thyroid-stimulating hormone (TSH) and/or free T4 must be obtained within 28 days prior to step 2 registration to obtain a baseline value\n* Total bilirubin =\\< 1.5 x institutional upper limit of normal (IULN) (except Gilbert's syndrome, who must have a total bilirubin \\< 3.0 mg/dL) (obtained within 28 days prior to step 2 registration)\n* Serum glutamic-oxaloacetic transaminase (SGOT) (aspartate aminotransferase \\[AST\\]) or serum glutamate pyruvate transaminase (SGPT) (alanine aminotransferase \\[ALT\\]) =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Alkaline phosphatase =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Serum creatinine =\\< IULN OR measured or calculated creatinine clearance \\>= 60 mL/min (obtained within 28 days prior to step 2 registration)\n* Women of childbearing potential must have a negative urine or serum pregnancy test within 28 day prior to registration; women/men of reproductive potential must have agreed to use an effective contraceptive method for the course of the study through 120 days after the last dose of study medication; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; a woman is considered to be of \"reproductive potential\" if she has had menses at any time in the preceding 12 consecutive months; in addition to routine contraceptive methods, \"effective contraception\" also includes heterosexual celibacy and surgery intended to prevent pregnancy (or with a side-effect of pregnancy prevention) defined as a hysterectomy, bilateral oophorectomy, bilateral tubal ligation, or vasectomy; however, if at any point a previously celibate patient chooses to become heterosexually active during the time period for use of contraceptive measures outlined in the protocol, he/she is responsible for beginning contraceptive measures; patients must not be pregnant or nursing; women of childbearing potential must plan to have a urine or serum pregnancy test within 72 hours prior to receiving the first dose of study medication; if the urine test is positive or cannot be confirmed as negative, a negative serum pregnancy test will be required\n* Patients must not have an active infection requiring systemic therapy at the time of starting therapy\n* Site must verify that there is no known change in the step 1 eligibility since initial registration",
+          "min_age": "18 Years",
+          "sex": "ALL"
+        }
+      },
+      {
+        "type": "status",
+        "phase": "generating",
+        "label": "Composing answer"
+      },
+      {
+        "type": "token",
+        "text": "NCT02954874 "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "\"Testing "
+      },
+      {
+        "type": "token",
+        "text": "MK-3475 "
+      },
+      {
+        "type": "token",
+        "text": "(Pembrolizumab) "
+      },
+      {
+        "type": "token",
+        "text": "as "
+      },
+      {
+        "type": "token",
+        "text": "Adjuvant "
+      },
+      {
+        "type": "token",
+        "text": "Therapy "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "Triple "
+      },
+      {
+        "type": "token",
+        "text": "Receptor-Negative "
+      },
+      {
+        "type": "token",
+        "text": "Breast "
+      },
+      {
+        "type": "token",
+        "text": "Cancer\", "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "PHASE3 "
+      },
+      {
+        "type": "token",
+        "text": "active "
+      },
+      {
+        "type": "token",
+        "text": "not "
+      },
+      {
+        "type": "token",
+        "text": "recruiting "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "in "
+      },
+      {
+        "type": "token",
+        "text": "breast "
+      },
+      {
+        "type": "token",
+        "text": "cancer. "
+      },
+      {
+        "type": "token",
+        "text": "This "
+      },
+      {
+        "type": "token",
+        "text": "randomized "
+      },
+      {
+        "type": "token",
+        "text": "phase "
+      },
+      {
+        "type": "token",
+        "text": "III "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "studies "
+      },
+      {
+        "type": "token",
+        "text": "how "
+      },
+      {
+        "type": "token",
+        "text": "well "
+      },
+      {
+        "type": "token",
+        "text": "pembrolizumab "
+      },
+      {
+        "type": "token",
+        "text": "works "
+      },
+      {
+        "type": "token",
+        "text": "in "
+      },
+      {
+        "type": "token",
+        "text": "treating "
+      },
+      {
+        "type": "token",
+        "text": "patients "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "triple-negative "
+      },
+      {
+        "type": "token",
+        "text": "breast "
+      },
+      {
+        "type": "token",
+        "text": "cancer. "
+      },
+      {
+        "type": "token",
+        "text": "Immunotherapy "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "monoclonal "
+      },
+      {
+        "type": "token",
+        "text": "antibodies, "
+      },
+      {
+        "type": "token",
+        "text": "such "
+      },
+      {
+        "type": "token",
+        "text": "as "
+      },
+      {
+        "type": "token",
+        "text": "pembrolizumab, "
+      },
+      {
+        "type": "token",
+        "text": "may "
+      },
+      {
+        "type": "token",
+        "text": "help "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "body's "
+      },
+      {
+        "type": "token",
+        "text": "immune "
+      },
+      {
+        "type": "token",
+        "text": "system "
+      },
+      {
+        "type": "token",
+        "text": "attack "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "cancer, "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "may "
+      },
+      {
+        "type": "token",
+        "text": "interfere "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "ability "
+      },
+      {
+        "type": "token",
+        "text": "of "
+      },
+      {
+        "type": "token",
+        "text": "tumor "
+      },
+      {
+        "type": "token",
+        "text": "cells "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "grow "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "spread. "
+      },
+      {
+        "type": "citations",
+        "items": [
+          {
+            "nct_id": "NCT02954874",
+            "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer"
+          }
+        ]
+      },
+      {
+        "type": "done"
+      }
+    ]
+  },
+  {
+    "id": "gated",
+    "label": "Patient summary (needs approval)",
+    "message": "Give me a plain language patient summary for NCT02954874",
+    "events": [
+      {
+        "type": "status",
+        "phase": "planning",
+        "label": "Planning"
+      },
+      {
+        "type": "status",
+        "phase": "retrieving",
+        "label": "Calling get_trial"
+      },
+      {
+        "type": "tool_call",
+        "id": "41a42ad6",
+        "name": "get_trial",
+        "args": {
+          "nct_id": "NCT02954874"
+        }
+      },
+      {
+        "type": "tool_result",
+        "id": "41a42ad6",
+        "name": "get_trial",
+        "data": {
+          "nct_id": "NCT02954874",
+          "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
+          "area": "breast cancer",
+          "phase": "PHASE3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "conditions": [
+            "Breast Carcinoma In Situ",
+            "Invasive Breast Carcinoma",
+            "Stage I Breast Cancer AJCC v7",
+            "Stage II Breast Cancer AJCC v6 and v7"
+          ],
+          "interventions": [
+            "Biospecimen Collection",
+            "Laboratory Biomarker Analysis",
+            "Patient Observation",
+            "Pembrolizumab"
+          ],
+          "sponsor": "National Cancer Institute (NCI)",
+          "enrollment": 1155,
+          "score": null,
+          "summary": "This randomized phase III trial studies how well pembrolizumab works in treating patients with triple-negative breast cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread.",
+          "eligibility": "Inclusion Criteria:\n\n* STEP 1 REGISTRATION\n* Patients must have histologically confirmed estrogen receptor (ER)-, progesterone receptor (PR)- and HER2-negative (triple-negative, TNBC) or ER-, PR- weakly positive and/or HER2- equivocal status and must not have received and not be planning to receive adjuvant anti-HER2 or endocrine therapies after completion of neoadjuvant chemotherapy; patients who are HER2-positive by American Society of Clinical Oncology (ASCO) College of American Pathologists (CAP) guidelines are ineligible; HER2-negative and HER2-equivocal cases as per ASCO CAP guidelines that do not receive HER2-targeted therapy are eligible; patients with weakly ER or PR positive disease, defined as ER and/or PR less than or equal to (=\\<) 5% by immunohistochemistry, are eligible if the treating physician considers the patient not eligible for adjuvant endocrine therapy; residual disease must be \\>= 1 cm in greatest dimension, and/or have positive lymph nodes (ypN1mi, ypN1, ypN2, ypN3) observed on pathologic exam\n\n  * NOTE: If the ER and/or HER2 results are discordant between the initial, pre-chemotherapy, and post-chemotherapy surgical tissue, the receptor status of the residual disease has to be used to determine eligibility. Immunohistochemistry (IHC)-positive isolated tumor cells in the lymph node (N0 \\[i+\\]) are not considered node-positive and these patients also must have \\>= 1 cm residual invasive cancer in the breast to be eligible.\n* Patients must not have metastatic disease (i.e., must be clinically M0 or Mx; systemic staging studies with imaging should follow routine practice as per National Comprehensive Cancer Network \\[NCCN\\] and ASCO guidelines); patients must not have locally recurrent disease\n* It is preferred that axillary lymph node sampling is performed after completion of neoadjuvant chemotherapy to allow more accurate assessment of pathologic response; complete axillary lymph node dissection (ALND) after neoadjuvant chemotherapy is recommended in the following situations:\n\n  * Patients had documented pathologic involvement of the axillary nodes (fine needle aspiration \\[FNA\\] or core biopsy) before neoadjuvant chemotherapy and had sentinel node biopsy after neoadjuvant chemotherapy with positive sentinel node(s)\n  * Patient had documented pathologic involvement of the axillary nodes (FNA or core biopsy) before neoadjuvant chemotherapy and had only 1 sentinel lymph node removed after neoadjuvant chemotherapy\n\n    * Except for (i) patients participating in the Alliance A11202 trial) or (ii) if the treating surgeon determines that a complete ALND is not in the best interest of the patient\n    * NOTE: Patients who undergo sentinel node biopsy before starting neoadjuvant treatment and do not undergo post neoadjuvant assessment of the axillary nodes or who have negative axillary nodes on post neoadjuvant assessment must have \\>= 1 cm residual invasive cancer in the breast after completion of neoadjuvant chemotherapy\n* Patients must have a minimum of five, available unstained formalin-fixed paraffin-embedded (FFPE) slides (4-5 micron thickness) from the residual (post-neoadjuvant) invasive tumor in primary site or lymph node; (these will be submitted to a central laboratory to determine PD-L1 expression); the tumor tissue must be adequate for PD-L1 testing, which typically requires a minimum of 100 cancer cells per slide; local PD-L1 results, even if available, will not substitute for central testing\n\n  * NOTE: Initial order for specimen kits should be placed at least two weeks prior to registering the first patient at each site\n* Patients must be offered the opportunity to participate in specimen banking\n* The BAHO substudy was permanently closed to accrual on June 23, 2020, and willingness of English-speaking patients to participate in the BAHO substudy is no longer applicable\n* Patients must have had neoadjuvant chemotherapy followed by surgery; the choice of neoadjuvant chemotherapy is determined by the treating physician; we recommend following the National Comprehensive Cancer Network (NCCN) treatment guidelines for TNBC; patients who cannot complete all planned treatment cycles for any reason are considered high risk and therefore are eligible for the study if they have residual disease; patients must have resolution of adverse event(s) of the most recent prior chemotherapy to grade 1 or less, except alopecia and =\\< grade 2 neuropathy which are allowed\n* Patients may receive post-operative (adjuvant) chemotherapy for up to 24 weeks of duration (e.g. 8 cycles of capecitabine as in the Capecitabine for Residual Cancer as Adjuvant Therapy (CREATE-X) trial; the 24-week duration does not include treatment delays) after completion of surgery at the discretion of the treating physician; co-enrollment to EA1131 is allowed, provided that patients complete or discontinue adjuvant chemotherapy prior to step 1 registration; at the time of step 1 registration, patients must have resolution of adverse event(s) of the most recent prior chemotherapy to =\\< grade 1, except alopecia and =\\< grade 2 neuropathy which are allowed; patients that have received adjuvant chemotherapy (including via co-enrollment to EA1131) must be registered to step 1 within 35 days after final dose of adjuvant chemotherapy\n* Patients must have completed their final breast surgery (rendering them free from disease) with clear resection margins for invasive cancer and DCIS within the following timelines:\n\n  * 90 days prior to step 1 screening registration for patients not receiving post-operative (adjuvant) chemotherapy OR\n  * 270 days prior to step 1 screening registration for patients who have received post-operative (adjuvant) chemotherapy Positive margins are allowed only if the surgical team of the patient deems further resection impossible\n* Patients for whom radiation therapy (RT) to the affected breast or chest wall and regional nodal areas is clinically indicated as per NCCN treatment guidelines, should receive routine RT after randomization when possible, and receive MK-3475 (pembrolizumab) concurrent with RT, if randomized to the experimental arm; however, routine RT administered, or initiated, prior to registration is also allowed; MK-3475 (pembrolizumab) may be added to ongoing radiation, or started after its completion, if randomized to the experimental arm, provided there are no \\> grade 1 radiation-related skin toxicities and provided that no radiosensitizing chemotherapy is being administered; co-enrollment in the Alliance A221505 (NCT03414970) and A011202 (NCT01901094) trials or in the NSABP-B51 (NCT01872975) trial is allowed, but patients must not be planning to receive radiation therapy given on these trials concurrently with MK-3475 (pembrolizumab) treatment on S1418/BR006; whether or not patient will receive RT and the extent of intended RT must be specified at time of registration; NOTE: Patients who receive post-operative chemotherapy may receive radiation therapy before or after the chemotherapy; a short course of reduced dose chemotherapy or other agents concomitant with radiation for radiation sensitization is not considered to be adjuvant chemotherapy\n* Patients must not have had prior immunotherapy with anti-PD-L1, anti-PD-1, anti-CTLA4 or similar drugs; patients must not be planning to receive any of the prohibited therapies during the screening or treatment phases of the study\n* Patients must not be planning to receive concomitantly other biologic therapy, hormonal therapy, other chemotherapy, surgery or other anti-cancer therapy except radiation therapy while receiving treatment on this protocol; however, patients receiving extended adjuvant endocrine therapy for an earlier ER positive breast cancer treated with curative intent and without recurrence for at least 5 years may continue with their endocrine therapy; elective surgery or surgery that is not related to cancer therapy is allowed, at the discretion of the treating investigator\n* Patients must be \\>= 18 years of age\n* Patients must have Zubrod performance status =\\< 2\n* Patients must not have a history of (non-infectious) pneumonitis that required steroids or evidence of active pneumonitis within 2 years prior to registration\n* Patients must not have active autoimmune disease that has required systemic treatment in past 2 years (i.e., with use of disease modifying agents, corticosteroids or immunosuppressive drugs); replacement therapy (e.g., thyroxine for pre-existing hypothyroidism, insulin for type I diabetes mellitus, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment\n* Patients must not have received live vaccines within 30 days prior to registration; examples of live vaccines include, but are not limited to, the following: measles, mumps, rubella, chicken pox, shingles, yellow fever, rabies, Bacillus Calmette-Guerin (BCG), and typhoid (oral) vaccine; seasonal influenza vaccines for injection are generally killed virus vaccines and are allowed; however, intranasal influenza vaccines (e.g., Flu-Mist) are live attenuated vaccines, and are not allowed\n* Patients must not have known active hepatitis B virus (HBV) or hepatitis C virus (HCV) infection prior to registration; patients who have completed curative therapy for HCV are eligible; patients with known human immunodeficiency virus (HIV) infection are eligible if they meet each of the following 3 criteria:\n\n  * CD4 counts \\>= 350 mm\\^3\n  * Serum HIV viral load of \\< 25,000 IU/ml and\n  * Treated on a stable antiretroviral regimen\n* No other prior invasive malignancy is allowed except for the following: adequately treated basal (or squamous cell) skin cancer, in situ breast or cervical cancer; stage I or II invasive cancer treated with a curative intent without evidence of disease recurrence for at least five years\n* Patients must have complete history and physical examination within 28 days prior to registration\n* Patients must be informed of the investigational nature of this study and must sign and give written informed consent for this protocol in accordance with institutional and federal guidelines\n* As a part of the Oncology Patient Enrollment Network (OPEN) registration process the treating institution's identity is provided in order to ensure that the current (within 365 days) date of institutional review board approval for this study has been entered in the system\n* STEP 2 REGISTRATION\n* Patients must not be registered to step 2 until receiving confirmation from the Southwest Oncology Group (SWOG) Statistical and Data Management Center that the patient's tissue specimen was adequate for PD-L1 testing; patients must be registered within 14 days of receiving the e-mail notification confirming submission was evaluable for PD-L1 status\n* Absolute neutrophil count (ANC) \\>= 1,500 microliter (mcL) (obtained within 28 days prior to step 2 registration)\n* Platelets \\>= 100,000/mcL (obtained within 28 days prior to step 2 registration)\n* Hemoglobin \\>= 9 g/dL (obtained within 28 days prior to step 2 registration)\n* A serum thyroid-stimulating hormone (TSH) and/or free T4 must be obtained within 28 days prior to step 2 registration to obtain a baseline value\n* Total bilirubin =\\< 1.5 x institutional upper limit of normal (IULN) (except Gilbert's syndrome, who must have a total bilirubin \\< 3.0 mg/dL) (obtained within 28 days prior to step 2 registration)\n* Serum glutamic-oxaloacetic transaminase (SGOT) (aspartate aminotransferase \\[AST\\]) or serum glutamate pyruvate transaminase (SGPT) (alanine aminotransferase \\[ALT\\]) =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Alkaline phosphatase =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Serum creatinine =\\< IULN OR measured or calculated creatinine clearance \\>= 60 mL/min (obtained within 28 days prior to step 2 registration)\n* Women of childbearing potential must have a negative urine or serum pregnancy test within 28 day prior to registration; women/men of reproductive potential must have agreed to use an effective contraceptive method for the course of the study through 120 days after the last dose of study medication; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; a woman is considered to be of \"reproductive potential\" if she has had menses at any time in the preceding 12 consecutive months; in addition to routine contraceptive methods, \"effective contraception\" also includes heterosexual celibacy and surgery intended to prevent pregnancy (or with a side-effect of pregnancy prevention) defined as a hysterectomy, bilateral oophorectomy, bilateral tubal ligation, or vasectomy; however, if at any point a previously celibate patient chooses to become heterosexually active during the time period for use of contraceptive measures outlined in the protocol, he/she is responsible for beginning contraceptive measures; patients must not be pregnant or nursing; women of childbearing potential must plan to have a urine or serum pregnancy test within 72 hours prior to receiving the first dose of study medication; if the urine test is positive or cannot be confirmed as negative, a negative serum pregnancy test will be required\n* Patients must not have an active infection requiring systemic therapy at the time of starting therapy\n* Site must verify that there is no known change in the step 1 eligibility since initial registration",
+          "min_age": "18 Years",
+          "sex": "ALL"
+        }
+      },
+      {
+        "type": "approval_request",
+        "id": "c1a085b1",
+        "tool": "draft_patient_summary",
+        "args": {
+          "nct_id": "NCT02954874"
+        },
+        "detail": "Drafting a patient-facing summary is a higher-stakes action and needs your approval before it runs."
+      },
+      {
+        "type": "done"
+      }
+    ],
+    "approval": {
+      "tool": "draft_patient_summary",
+      "args": {
+        "nct_id": "NCT02954874"
+      }
+    },
+    "approvedEvents": [
+      {
+        "type": "status",
+        "phase": "generating",
+        "label": "Approved - running draft_patient_summary"
+      },
+      {
+        "type": "tool_call",
+        "id": "b287d0d1",
+        "name": "draft_patient_summary",
+        "args": {
+          "nct_id": "NCT02954874"
+        }
+      },
+      {
+        "type": "tool_result",
+        "id": "b287d0d1",
+        "name": "draft_patient_summary",
+        "data": {
+          "nct_id": "NCT02954874",
+          "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
+          "summary": "This randomized phase III trial studies how well pembrolizumab works in treating patients with triple-negative breast cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread.",
+          "eligibility": "Inclusion Criteria:\n\n* STEP 1 REGISTRATION\n* Patients must have histologically confirmed estrogen receptor (ER)-, progesterone receptor (PR)- and HER2-negative (triple-negative, TNBC) or ER-, PR- weakly positive and/or HER2- equivocal status and must not have received and not be planning to receive adjuvant anti-HER2 or endocrine therapies after completion of neoadjuvant chemotherapy; patients who are HER2-positive by American Society of Clinical Oncology (ASCO) College of American Pathologists (CAP) guidelines are ineligible; HER2-negative and HER2-equivocal cases as per ASCO CAP guidelines that do not receive HER2-targeted therapy are eligible; patients with weakly ER or PR positive disease, defined as ER and/or PR less than or equal to (=\\<) 5% by immunohistochemistry, are eligible if the treating physician considers the patient not eligible for adjuvant endocrine therapy; residual disease must be \\>= 1 cm in greatest dimension, and/or have positive lymph nodes (ypN1mi, ypN1, ypN2, ypN3) observed on pathologic exam\n\n  * NOTE: If the ER and/or HER2 results are discordant between the initial, pre-chemotherapy, and post-chemotherapy surgical tissue, the receptor status of the residual disease has to be used to determine eligibility. Immunohistochemistry (IHC)-positive isolated tumor cells in the lymph node (N0 \\[i+\\]) are not considered node-positive and these patients also must have \\>= 1 cm residual invasive cancer in the breast to be eligible.\n* Patients must not have metastatic disease (i.e., must be clinically M0 or Mx; systemic staging studies with imaging should follow routine practice as per National Comprehensive Cancer Network \\[NCCN\\] and ASCO guidelines); patients must not have locally recurrent disease\n* It is preferred that axillary lymph node sampling is performed after completion of neoadjuvant chemotherapy to allow more accurate assessment of pathologic response; complete axillary lymph node dissection (ALND) after neoadjuvant chemotherapy is recommended in the following situations:\n\n  * Patients had documented pathologic involvement of the axillary nodes (fine needle aspiration \\[FNA\\] or core biopsy) before neoadjuvant chemotherapy and had sentinel node biopsy after neoadjuvant chemotherapy with positive sentinel node(s)\n  * Patient had documented pathologic involvement of the axillary nodes (FNA or core biopsy) before neoadjuvant chemotherapy and had only 1 sentinel lymph node removed after neoadjuvant chemotherapy\n\n    * Except for (i) patients participating in the Alliance A11202 trial) or (ii) if the treating surgeon determines that a complete ALND is not in the best interest of the patient\n    * NOTE: Patients who undergo sentinel node biopsy before starting neoadjuvant treatment and do not undergo post neoadjuvant assessment of the axillary nodes or who have negative axillary nodes on post neoadjuvant assessment must have \\>= 1 cm residual invasive cancer in the breast after completion of neoadjuvant chemotherapy\n* Patients must have a minimum of five, available unstained formalin-fixed paraffin-embedded (FFPE) slides (4-5 micron thickness) from the residual (post-neoadjuvant) invasive tumor in primary site or lymph node; (these will be submitted to a central laboratory to determine PD-L1 expression); the tumor tissue must be adequate for PD-L1 testing, which typically requires a minimum of 100 cancer cells per slide; local PD-L1 results, even if available, will not substitute for central testing\n\n  * NOTE: Initial order for specimen kits should be placed at least two weeks prior to registering the first patient at each site\n* Patients must be offered the opportunity to participate in specimen banking\n* The BAHO substudy was permanently closed to accrual on June 23, 2020, and willingness of English-speaking patients to participate in the BAHO substudy is no longer applicable\n* Patients must have had neoadjuvant chemotherapy followed by surgery; the choice of neoadjuvant chemotherapy is determined by the treating physician; we recommend following the National Comprehensive Cancer Network (NCCN) treatment guidelines for TNBC; patients who cannot complete all planned treatment cycles for any reason are considered high risk and therefore are eligible for the study if they have residual disease; patients must have resolution of adverse event(s) of the most recent prior chemotherapy to grade 1 or less, except alopecia and =\\< grade 2 neuropathy which are allowed\n* Patients may receive post-operative (adjuvant) chemotherapy for up to 24 weeks of duration (e.g. 8 cycles of capecitabine as in the Capecitabine for Residual Cancer as Adjuvant Therapy (CREATE-X) trial; the 24-week duration does not include treatment delays) after completion of surgery at the discretion of the treating physician; co-enrollment to EA1131 is allowed, provided that patients complete or discontinue adjuvant chemotherapy prior to step 1 registration; at the time of step 1 registration, patients must have resolution of adverse event(s) of the most recent prior chemotherapy to =\\< grade 1, except alopecia and =\\< grade 2 neuropathy which are allowed; patients that have received adjuvant chemotherapy (including via co-enrollment to EA1131) must be registered to step 1 within 35 days after final dose of adjuvant chemotherapy\n* Patients must have completed their final breast surgery (rendering them free from disease) with clear resection margins for invasive cancer and DCIS within the following timelines:\n\n  * 90 days prior to step 1 screening registration for patients not receiving post-operative (adjuvant) chemotherapy OR\n  * 270 days prior to step 1 screening registration for patients who have received post-operative (adjuvant) chemotherapy Positive margins are allowed only if the surgical team of the patient deems further resection impossible\n* Patients for whom radiation therapy (RT) to the affected breast or chest wall and regional nodal areas is clinically indicated as per NCCN treatment guidelines, should receive routine RT after randomization when possible, and receive MK-3475 (pembrolizumab) concurrent with RT, if randomized to the experimental arm; however, routine RT administered, or initiated, prior to registration is also allowed; MK-3475 (pembrolizumab) may be added to ongoing radiation, or started after its completion, if randomized to the experimental arm, provided there are no \\> grade 1 radiation-related skin toxicities and provided that no radiosensitizing chemotherapy is being administered; co-enrollment in the Alliance A221505 (NCT03414970) and A011202 (NCT01901094) trials or in the NSABP-B51 (NCT01872975) trial is allowed, but patients must not be planning to receive radiation therapy given on these trials concurrently with MK-3475 (pembrolizumab) treatment on S1418/BR006; whether or not patient will receive RT and the extent of intended RT must be specified at time of registration; NOTE: Patients who receive post-operative chemotherapy may receive radiation therapy before or after the chemotherapy; a short course of reduced dose chemotherapy or other agents concomitant with radiation for radiation sensitization is not considered to be adjuvant chemotherapy\n* Patients must not have had prior immunotherapy with anti-PD-L1, anti-PD-1, anti-CTLA4 or similar drugs; patients must not be planning to receive any of the prohibited therapies during the screening or treatment phases of the study\n* Patients must not be planning to receive concomitantly other biologic therapy, hormonal therapy, other chemotherapy, surgery or other anti-cancer therapy except radiation therapy while receiving treatment on this protocol; however, patients receiving extended adjuvant endocrine therapy for an earlier ER positive breast cancer treated with curative intent and without recurrence for at least 5 years may continue with their endocrine therapy; elective surgery or surgery that is not related to cancer therapy is allowed, at the discretion of the treating investigator\n* Patients must be \\>= 18 years of age\n* Patients must have Zubrod performance status =\\< 2\n* Patients must not have a history of (non-infectious) pneumonitis that required steroids or evidence of active pneumonitis within 2 years prior to registration\n* Patients must not have active autoimmune disease that has required systemic treatment in past 2 years (i.e., with use of disease modifying agents, corticosteroids or immunosuppressive drugs); replacement therapy (e.g., thyroxine for pre-existing hypothyroidism, insulin for type I diabetes mellitus, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment\n* Patients must not have received live vaccines within 30 days prior to registration; examples of live vaccines include, but are not limited to, the following: measles, mumps, rubella, chicken pox, shingles, yellow fever, rabies, Bacillus Calmette-Guerin (BCG), and typhoid (oral) vaccine; seasonal influenza vaccines for injection are generally killed virus vaccines and are allowed; however, intranasal influenza vaccines (e.g., Flu-Mist) are live attenuated vaccines, and are not allowed\n* Patients must not have known active hepatitis B virus (HBV) or hepatitis C virus (HCV) infection prior to registration; patients who have completed curative therapy for HCV are eligible; patients with known human immunodeficiency virus (HIV) infection are eligible if they meet each of the following 3 criteria:\n\n  * CD4 counts \\>= 350 mm\\^3\n  * Serum HIV viral load of \\< 25,000 IU/ml and\n  * Treated on a stable antiretroviral regimen\n* No other prior invasive malignancy is allowed except for the following: adequately treated basal (or squamous cell) skin cancer, in situ breast or cervical cancer; stage I or II invasive cancer treated with a curative intent without evidence of disease recurrence for at least five years\n* Patients must have complete history and physical examination within 28 days prior to registration\n* Patients must be informed of the investigational nature of this study and must sign and give written informed consent for this protocol in accordance with institutional and federal guidelines\n* As a part of the Oncology Patient Enrollment Network (OPEN) registration process the treating institution's identity is provided in order to ensure that the current (within 365 days) date of institutional review board approval for this study has been entered in the system\n* STEP 2 REGISTRATION\n* Patients must not be registered to step 2 until receiving confirmation from the Southwest Oncology Group (SWOG) Statistical and Data Management Center that the patient's tissue specimen was adequate for PD-L1 testing; patients must be registered within 14 days of receiving the e-mail notification confirming submission was evaluable for PD-L1 status\n* Absolute neutrophil count (ANC) \\>= 1,500 microliter (mcL) (obtained within 28 days prior to step 2 registration)\n* Platelets \\>= 100,000/mcL (obtained within 28 days prior to step 2 registration)\n* Hemoglobin \\>= 9 g/dL (obtained within 28 days prior to step 2 registration)\n* A serum thyroid-stimulating hormone (TSH) and/or free T4 must be obtained within 28 days prior to step 2 registration to obtain a baseline value\n* Total bilirubin =\\< 1.5 x institutional upper limit of normal (IULN) (except Gilbert's syndrome, who must have a total bilirubin \\< 3.0 mg/dL) (obtained within 28 days prior to step 2 registration)\n* Serum glutamic-oxaloacetic transaminase (SGOT) (aspartate aminotransferase \\[AST\\]) or serum glutamate pyruvate transaminase (SGPT) (alanine aminotransferase \\[ALT\\]) =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Alkaline phosphatase =\\< 2.5 x IULN (obtained within 28 days prior to step 2 registration)\n* Serum creatinine =\\< IULN OR measured or calculated creatinine clearance \\>= 60 mL/min (obtained within 28 days prior to step 2 registration)\n* Women of childbearing potential must have a negative urine or serum pregnancy test within 28 day prior to registration; women/men of reproductive potential must have agreed to use an effective contraceptive method for the course of the study through 120 days after the last dose of study medication; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; a woman is considered to be of \"reproductive potential\" if she has had menses at any time in the preceding 12 consecutive months; in addition to routine contraceptive methods, \"effective contraception\" also includes heterosexual celibacy and surgery intended to prevent pregnancy (or with a side-effect of pregnancy prevention) defined as a hysterectomy, bilateral oophorectomy, bilateral tubal ligation, or vasectomy; however, if at any point a previously celibate patient chooses to become heterosexually active during the time period for use of contraceptive measures outlined in the protocol, he/she is responsible for beginning contraceptive measures; patients must not be pregnant or nursing; women of childbearing potential must plan to have a urine or serum pregnancy test within 72 hours prior to receiving the first dose of study medication; if the urine test is positive or cannot be confirmed as negative, a negative serum pregnancy test will be required\n* Patients must not have an active infection requiring systemic therapy at the time of starting therapy\n* Site must verify that there is no known change in the step 1 eligibility since initial registration"
+        }
+      },
+      {
+        "type": "token",
+        "text": "In "
+      },
+      {
+        "type": "token",
+        "text": "plain "
+      },
+      {
+        "type": "token",
+        "text": "language: "
+      },
+      {
+        "type": "token",
+        "text": "this "
+      },
+      {
+        "type": "token",
+        "text": "study "
+      },
+      {
+        "type": "token",
+        "text": "(NCT02954874) "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "looking "
+      },
+      {
+        "type": "token",
+        "text": "at "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "new "
+      },
+      {
+        "type": "token",
+        "text": "approach "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "people "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "this "
+      },
+      {
+        "type": "token",
+        "text": "condition. "
+      },
+      {
+        "type": "token",
+        "text": "What "
+      },
+      {
+        "type": "token",
+        "text": "it "
+      },
+      {
+        "type": "token",
+        "text": "involves: "
+      },
+      {
+        "type": "token",
+        "text": "This "
+      },
+      {
+        "type": "token",
+        "text": "randomized "
+      },
+      {
+        "type": "token",
+        "text": "phase "
+      },
+      {
+        "type": "token",
+        "text": "III "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "studies "
+      },
+      {
+        "type": "token",
+        "text": "how "
+      },
+      {
+        "type": "token",
+        "text": "well "
+      },
+      {
+        "type": "token",
+        "text": "pembrolizumab "
+      },
+      {
+        "type": "token",
+        "text": "works "
+      },
+      {
+        "type": "token",
+        "text": "in "
+      },
+      {
+        "type": "token",
+        "text": "treating "
+      },
+      {
+        "type": "token",
+        "text": "patients "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "triple-negative "
+      },
+      {
+        "type": "token",
+        "text": "breast "
+      },
+      {
+        "type": "token",
+        "text": "cancer. "
+      },
+      {
+        "type": "token",
+        "text": "Immunotherapy "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "monoclonal "
+      },
+      {
+        "type": "token",
+        "text": "antibodies, "
+      },
+      {
+        "type": "token",
+        "text": "such "
+      },
+      {
+        "type": "token",
+        "text": "as "
+      },
+      {
+        "type": "token",
+        "text": "pembrolizumab, "
+      },
+      {
+        "type": "token",
+        "text": "may "
+      },
+      {
+        "type": "token",
+        "text": "help "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "body's "
+      },
+      {
+        "type": "token",
+        "text": "immune "
+      },
+      {
+        "type": "token",
+        "text": "system "
+      },
+      {
+        "type": "token",
+        "text": "attack "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "cancer, "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "may "
+      },
+      {
+        "type": "token",
+        "text": "interfere "
+      },
+      {
+        "type": "token",
+        "text": "with "
+      },
+      {
+        "type": "token",
+        "text": "the "
+      },
+      {
+        "type": "token",
+        "text": "ability "
+      },
+      {
+        "type": "token",
+        "text": "of "
+      },
+      {
+        "type": "token",
+        "text": "tumor "
+      },
+      {
+        "type": "token",
+        "text": "cells "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "grow "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "spread. "
+      },
+      {
+        "type": "token",
+        "text": "Who "
+      },
+      {
+        "type": "token",
+        "text": "may "
+      },
+      {
+        "type": "token",
+        "text": "take "
+      },
+      {
+        "type": "token",
+        "text": "part: "
+      },
+      {
+        "type": "token",
+        "text": "Inclusion "
+      },
+      {
+        "type": "token",
+        "text": "Criteria: "
+      },
+      {
+        "type": "token",
+        "text": "* "
+      },
+      {
+        "type": "token",
+        "text": "STEP "
+      },
+      {
+        "type": "token",
+        "text": "1 "
+      },
+      {
+        "type": "token",
+        "text": "REGISTRATION "
+      },
+      {
+        "type": "token",
+        "text": "* "
+      },
+      {
+        "type": "token",
+        "text": "Patients "
+      },
+      {
+        "type": "token",
+        "text": "must "
+      },
+      {
+        "type": "token",
+        "text": "have "
+      },
+      {
+        "type": "token",
+        "text": "histologically "
+      },
+      {
+        "type": "token",
+        "text": "confirmed "
+      },
+      {
+        "type": "token",
+        "text": "estrogen "
+      },
+      {
+        "type": "token",
+        "text": "receptor "
+      },
+      {
+        "type": "token",
+        "text": "(ER)-, "
+      },
+      {
+        "type": "token",
+        "text": "progesterone "
+      },
+      {
+        "type": "token",
+        "text": "receptor "
+      },
+      {
+        "type": "token",
+        "text": "(PR)- "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "HER2-negative "
+      },
+      {
+        "type": "token",
+        "text": "(triple-negative, "
+      },
+      {
+        "type": "token",
+        "text": "TNBC) "
+      },
+      {
+        "type": "token",
+        "text": "or "
+      },
+      {
+        "type": "token",
+        "text": "ER-, "
+      },
+      {
+        "type": "token",
+        "text": "PR- "
+      },
+      {
+        "type": "token",
+        "text": "weakly "
+      },
+      {
+        "type": "token",
+        "text": "positive "
+      },
+      {
+        "type": "token",
+        "text": "and/or "
+      },
+      {
+        "type": "token",
+        "text": "HER2- "
+      },
+      {
+        "type": "token",
+        "text": "equivocal "
+      },
+      {
+        "type": "token",
+        "text": "status "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "must "
+      },
+      {
+        "type": "token",
+        "text": "not "
+      },
+      {
+        "type": "token",
+        "text": "have "
+      },
+      {
+        "type": "token",
+        "text": "received "
+      },
+      {
+        "type": "token",
+        "text": "and "
+      },
+      {
+        "type": "token",
+        "text": "not "
+      },
+      {
+        "type": "token",
+        "text": "be "
+      },
+      {
+        "type": "token",
+        "text": "planning "
+      },
+      {
+        "type": "token",
+        "text": "to "
+      },
+      {
+        "type": "token",
+        "text": "receive... "
+      },
+      {
+        "type": "token",
+        "text": "This "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "general "
+      },
+      {
+        "type": "token",
+        "text": "information, "
+      },
+      {
+        "type": "token",
+        "text": "not "
+      },
+      {
+        "type": "token",
+        "text": "medical "
+      },
+      {
+        "type": "token",
+        "text": "advice "
+      },
+      {
+        "type": "token",
+        "text": "- "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "doctor "
+      },
+      {
+        "type": "token",
+        "text": "should "
+      },
+      {
+        "type": "token",
+        "text": "confirm "
+      },
+      {
+        "type": "token",
+        "text": "whether "
+      },
+      {
+        "type": "token",
+        "text": "any "
+      },
+      {
+        "type": "token",
+        "text": "trial "
+      },
+      {
+        "type": "token",
+        "text": "is "
+      },
+      {
+        "type": "token",
+        "text": "right "
+      },
+      {
+        "type": "token",
+        "text": "for "
+      },
+      {
+        "type": "token",
+        "text": "a "
+      },
+      {
+        "type": "token",
+        "text": "given "
+      },
+      {
+        "type": "token",
+        "text": "patient. "
+      },
+      {
+        "type": "citations",
+        "items": [
+          {
+            "nct_id": "NCT02954874",
+            "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer"
+          }
+        ]
+      },
+      {
+        "type": "done"
+      }
+    ]
+  }
+]

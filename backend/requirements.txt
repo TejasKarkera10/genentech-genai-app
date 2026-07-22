@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn>=0.30
+langchain>=0.3
+langchain-core>=0.3
+langgraph>=0.2
+scikit-learn>=1.5
+numpy>=1.26
+requests>=2.31
+sse-starlette>=2.1
+pydantic>=2.8
+pytest>=8.0
+httpx>=0.27
