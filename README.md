@@ -5,10 +5,8 @@ conversational assistant that plans, calls tools, and returns grounded
 answers over real clinical-trial data, with tool-call visualization,
 generative UI, and human-in-the-loop approval for higher-stakes actions.
 
-Built to mirror the Genentech *Senior Data Scientist, GenAI Application
-Specialist* role: the experience layer where reasoning agents, streaming
-responses, and generative interfaces meet real users, backed by a
-LangChain/LangGraph agent.
+It is the experience layer where reasoning agents, streaming responses, and
+generative interfaces meet real users, backed by a LangChain/LangGraph agent.
 
 | Streaming + generative UI | Human-in-the-loop approval | Grounded result |
 |---|---|---|
@@ -35,8 +33,8 @@ LangChain/LangGraph agent.
   SSE orchestrator for the live UI and a compiled LangGraph `StateGraph` for
   structured runs and tests.
 - **Grounded in real data.** 316 real trials pulled from the ClinicalTrials.gov
-  v2 API across oncology, immunology, neuroscience, and ophthalmology
-  (Genentech's therapeutic areas). Answers cite NCT ids that link out.
+  v2 API across oncology, immunology, neuroscience, and ophthalmology.
+  Answers cite NCT ids that link out.
 
 ## Architecture
 
