@@ -35,6 +35,12 @@ generative interfaces meet real users, backed by a LangChain/LangGraph agent.
 - **Grounded in real data.** 316 real trials pulled from the ClinicalTrials.gov
   v2 API across oncology, immunology, neuroscience, and ophthalmology.
   Answers cite NCT ids that link out.
+- **MCP server for the same tools.** `search_trials`, `get_trial`, and
+  `draft_patient_summary` are also exposed over the Model Context Protocol
+  (`app/mcp_server.py`, via the official `mcp` SDK's `FastMCP`), so any
+  MCP-compatible client (Claude Desktop, an MCP inspector, another agent
+  framework) can call them directly - independent of this app's own
+  FastAPI/LangChain agent loop.
 
 ## Architecture
 
@@ -69,7 +75,10 @@ make backend                                 # http://localhost:8000
 # Terminal 2 - front-end pointed at the backend
 cd frontend && VITE_API_BASE=http://localhost:8000 VITE_BASE=/ npm run dev
 
-make test                                    # 11 backend + 5 front-end tests
+make test                                    # 15 backend + 5 front-end tests
+
+# Inspect/run the MCP server directly (needs `mcp[cli]`, see requirements.txt)
+cd backend && mcp dev app/mcp_server.py       # opens the MCP Inspector UI
 ```
 
 Without a backend, the front-end runs in **demo mode**, replaying recorded
@@ -112,8 +121,9 @@ backend/
     agent.py          streaming SSE orchestrator (typed event protocol)
     graph.py          LangGraph StateGraph (plan → act → respond)
     main.py           FastAPI app (SSE + structured endpoints)
+    mcp_server.py     MCP server exposing the same tools (FastMCP)
     record_demo.py    records transcripts for the offline front-end
-  tests/              11 tests: retrieval, planner, tools, graph, streaming
+  tests/              15 tests: retrieval, planner, tools, graph, streaming, MCP
 frontend/
   src/
     types.ts          the shared event protocol
